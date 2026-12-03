@@ -113,6 +113,7 @@ The world is simultaneously underwater and on fire, and people want to know what
 ## Development
 
 - [1 Click Impact](https://docs.1clickimpact.com/) - Comprehensive sustainability API platform for developers featuring Tree Planting API, Carbon Capture API, Ocean Cleanup API, and more. Plant trees with every purchase, offset carbon emissions automatically, clean oceans, and integrate sustainability features seamlessly into your existing products. Easy integration for e-commerce platforms, mobile apps, and web applications to make any business climate-positive with minimal code.
+- [EPA ECHO Environmental Compliance MCP](https://github.com/theluckystrike/epa-echo-environmental-compliance-mcp) - Open-source remote MCP server for querying U.S. EPA ECHO facility compliance records, environmental permits, and enforcement actions with zero API keys.
 - [Step CI](https://docs.stepci.com/guides/co2-testing.html) - Open-source framework for API Quality Assurance, which tests REST, GraphQL and gRPC automated and from Open API spec. It lets you calculate carbon emissions of your API calls.
 
 ## Documentaries
