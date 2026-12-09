@@ -244,6 +244,7 @@ The world is simultaneously underwater and on fire, and people want to know what
 - [awesome-sustainability-jobs](https://github.com/pogopaule/awesome-sustainability-jobs) - A curated, open source list of developer jobs in the sustainability sector.
 - [Circul'R](https://www.circul-r.com/) - Bridging startups and companies so they can co-create circular economy solutions
 - [Data Science for Social Good](https://dssg-berlin.org/) - Berlin based group helping NGOs to make use of their data by connecting them with volunteer data scientists and analysts.
+- [Flyway](https://theflyway.work) - Totally free job board for remote, part-time, contract, and short-term climate, ESG, sustainability, and social-impact roles worldwide, including visa-friendly and career-changer categories.
 - [GoodWork](https://www.goodwork.ca/) - GoodWork is a Canadian community of environmental changemakers, sustainability professionals, job seekers and volunteers.
 - [Green Jobs Network](https://greenjobs.greenjobsearch.org/) - Job board that connects employers with job seekers who are interested in jobs that focus on environmental or social responsibility. Not just tech jobs like some of these boards, they cover all sorts of jobs.
 - [GreenJobs](https://greenjobs.com) - Site advertising a wide variety of green jobs to enhance your environmental career.
