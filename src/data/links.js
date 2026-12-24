@@ -183,14 +183,14 @@ export const links = [
         "description": "Stylish products produced ethically from upcycled materials. Bags made from cement bags, tires, and jewelry made from upcycled bullet casings."
       },
       {
-        "name": "MUD Jeans",
-        "url": "https://mudjeans.eu/",
-        "description": "Zero impact jeans production obeying circular economy principles, paying fair wages and offering a repair service."
-      },
-      {
         "name": "Mezzoroni",
         "url": "https://mezzoroni.com/",
         "description": "Oeko-tex certificated, cruelty free customizable linen clothing brand. All of the packaging are plastic free."
+      },
+      {
+        "name": "MUD Jeans",
+        "url": "https://mudjeans.eu/",
+        "description": "Zero impact jeans production obeying circular economy principles, paying fair wages and offering a repair service."
       },
       {
         "name": "NN07",
@@ -288,6 +288,11 @@ export const links = [
         "description": "Make sure your makeup, biofuel, popcorn, candy, and other [various products](https://www.ethicalconsumer.org/palm-oil/palm-oil-free-list) are palm-oil free. The World Wildlife Fund estimates that 48 football fields worth of rainforest are cut down every minute! It’s estimated that palm oil plantations now cover around 27 million hectares. The forests being clear cut are often habitat for orangutans, who will be completely gone within 5-10 years at this rate."
       },
       {
+        "name": "Paprcuts",
+        "url": "https://www.paprcuts.de/",
+        "description": "Wallets, watches and sneakers made out of Tyvek® (light as paper, mechanically recyclable, water resistant). 100% recyclable and vegan."
+      },
+      {
         "name": "Pela Case",
         "url": "https://pelacase.com/",
         "description": "100% Compostable phone case for iPhone and Android made with flax. Also zero-waste screen protectors and sunglasses."
@@ -296,6 +301,11 @@ export const links = [
         "name": "TomatoInk",
         "url": "https://www.tomatoink.com/",
         "description": "TomatoInk is an eco-friendly, low-cost provider of ink and toner. By packaging ink in remanufactured cartridges, we pass along substantial savings both financial and environmental to you. “Our factory collects high-quality used cartridges. There, they are professionally cleaned and inspected and any defective parts get replaced. The cartridges then get filled with high-quality ink comparable to that used in name-brand cartridges. And finally, every single cartridge is inspected and test printed.”"
+      },
+      {
+        "name": "Wijld",
+        "url": "https://www.wijld.com/",
+        "description": "wijld stands for stylish, fair and environmentally friendly clothing made of wood."
       }
     ]
   },
@@ -413,14 +423,14 @@ export const links = [
         "description": "Anyone with a Chase, Wells Fargo, Citi Bank account could do the world a favour by cutting that card in half. Customers of any of the fossil fuel funding banks in this list could. Phone up, tell them to cancel your account because they're funding _still funding coal and fracking_, and put another little ding in their bottom line. Find an ethical bank, they've usually got better fees and more friendly support staff anyway."
       },
       {
-        "name": "EQ Investors",
-        "url": "https://eqinvestors.co.uk/individuals",
-        "description": "Impact investing is an exciting and rapidly growing industry powered by investors who are determined to generate social and environmental impact as well as financial returns."
-      },
-      {
         "name": "Ecology Building Society",
         "url": "https://www.ecology.co.uk/",
         "description": "Need a savings account or a mortgage, but don't want the money being used for the usual awful stuff banks fund? Ecology are dedicated to improving the environment by supporting and promoting ecological building practices and sustainable communities. They'll even give mortgage to folks trying to buy woodlands, or to buy fields and create woodland!"
+      },
+      {
+        "name": "EQ Investors",
+        "url": "https://eqinvestors.co.uk/individuals",
+        "description": "Impact investing is an exciting and rapidly growing industry powered by investors who are determined to generate social and environmental impact as well as financial returns."
       },
       {
         "name": "Global Alliance for Banking on Values",
@@ -486,11 +496,6 @@ export const links = [
         "name": "Able & Cole",
         "url": "https://www.abelandcole.co.uk/",
         "description": "Get fruit, veg, pantry staples, and other organic food delivered in returnable, reusable, recyclable packaging. Seasonal boxes of veg so its not traveling around the world, sustainably sourced fish, they've even got beer."
-      },
-      {
-        "name": "NotCo",
-        "url": "https://notco.com",
-        "description": "The Not Company is a Foodtech, that reinvents animal-based foods using only plants. Unlike traditional food businesses, the company uses technology to recreate the same products we love to eat in a natural, sustainable and affordable way, keeping it functional, easy to use and mouthwateringly delicious. They use Artificial Intelligence to build a library of thousands of Plants and find how to use them, to recreate the same taste, smell, function, look and feel of the products we love. ALL PLANT-BASED."
       },
       {
         "name": "All Plants - Vegan Prepared Meals",
@@ -593,6 +598,16 @@ export const links = [
         "description": "With lists for your freezer, fridge and pantry, you can easily check what food you have left, see what food you need to use first, plan your meals, create a shopping list, avoid unnecessary purchases, reduce food waste and save a bunch of money."
       },
       {
+        "name": "NotCo",
+        "url": "https://notco.com",
+        "description": "The Not Company is a Foodtech, that reinvents animal-based foods using only plants. Unlike traditional food businesses, the company uses technology to recreate the same products we love to eat in a natural, sustainable and affordable way, keeping it functional, easy to use and mouthwateringly delicious. They use Artificial Intelligence to build a library of thousands of Plants and find how to use them, to recreate the same taste, smell, function, look and feel of the products we love. ALL PLANT-BASED."
+      },
+      {
+        "name": "OddBox",
+        "url": "https://www.oddbox.co.uk",
+        "description": "English Certified B Corp that is reducing food waste. Collects food rejected by Supermarkets, directly from farms and delivers to your door. £10 off your first box with this link (https://mention-me.com/m/ol/qd4ho-0d5026f88d). I will plant trees through Ecologi with the £10 I get for this."
+      },
+      {
         "name": "Olio",
         "url": "https://olioex.com/",
         "description": "We connect neighbors to share food, and other things, rather than chuck them away."
@@ -608,6 +623,11 @@ export const links = [
         "description": "Seafood Watch recommends seafood that is fished or farmed in ways that promote healthy oceans. They recommend best options, good alternatives, and things to avoid."
       },
       {
+        "name": "The Felix Project",
+        "url": "https://thefelixproject.org/",
+        "description": "London-based charity that collects fresh, nutritious food that cannot be sold. Deliver this surplus food to charities and schools so they can provide healthy meals and help the most vulnerable in our society. Reducing food waste and poverty."
+      },
+      {
         "name": "The Rotten Fruit Box",
         "url": "https://therottenfruitbox.com/",
         "description": "100% Natural Freeze-Dried Fruit Snacks from Spain and Portugal shipped to you. The fruit you’re enjoying would have otherwise gone unused and rotted away on the ground. We also think that the name \"Rotten\" helps bring attention to the serious issue of food waste. Delicious, healthy, 100% natural, with a long shelf life, our freeze dried fruit snack pouches are ideal for home, work, office, to take to school, camping or just about anywhere. Help reduce food waste. Help small local farmers. 100% compostable packaging, ships with your local postal service because it is the lowest carbon footprint option."
@@ -621,16 +641,6 @@ export const links = [
         "name": "We Are Phenix",
         "url": "https://wearephenix.com/en/",
         "description": "Buy unsold goods from local businesses at a reduced price. Sell expired products to clients, donate to charities, reuse organic waste for animal food, and more. With over 100k meals saved per day, we are well on our way to reach the objective of zero food waste."
-      },
-      {
-        "name": "The Felix Project",
-        "url": "https://thefelixproject.org/",
-        "description": "London-based charity that collects fresh, nutritious food that cannot be sold. Deliver this surplus food to charities and schools so they can provide healthy meals and help the most vulnerable in our society. Reducing food waste and poverty."
-      },
-      {
-        "name": "OddBox",
-        "url": "https://www.oddbox.co.uk",
-        "description": "English Certified B Corp that is reducing food waste. Collects food rejected by Supermarkets, directly from farms and delivers to your door. £10 off your first box with this link (https://mention-me.com/m/ol/qd4ho-0d5026f88d). I will plant trees through Ecologi with the £10 I get for this."
       }
     ]
   },
@@ -641,6 +651,11 @@ export const links = [
         "name": "Arbor",
         "url": "https://www.arbor.eco/",
         "description": "A carbon accounting platform that helps companies calculate and reduce emissions to reach net zero. It specializes in automated Product Carbon Footprinting (PCF) to measure impact across the full lifecycle."
+      },
+      {
+        "name": "atmosfair",
+        "url": "https://www.atmosfair.de/",
+        "description": "Calculate the footprint for flights and buy compensation or donate to offset any number of carbon emissions. Tax-deductible in Germany."
       },
       {
         "name": "Carbon Analytics",
@@ -721,11 +736,6 @@ export const links = [
         "name": "Zellar",
         "url": "https://zellar.com/",
         "description": "Get an energy profile for your company to understand your energy consumption, and how much CO2 is being generated to power your business. We’ll then let you compare your profile to other local businesses or similar businesses across the UK, then track performance over time. Get advice and even unlock funds to finance any investments you may need to make on your journey to zero carbon."
-      },
-      {
-        "name": "atmosfair",
-        "url": "https://www.atmosfair.de/",
-        "description": "Calculate the footprint for flights and buy compensation or donate to offset any number of carbon emissions. Tax-deductible in Germany."
       }
     ]
   },
@@ -748,11 +758,6 @@ export const links = [
         "description": "You could get money towards renewable heating costs in your home. You can claim for biomass boilers, solar water heating, heat pumps. Payments are made for 7 years and are based on the amount of renewable heat made by your heating system."
       },
       {
-        "name": "EPA's Responsible Appliance Disposal",
-        "url": "https://www.epa.gov/rad",
-        "description": "RAD is a voluntary partnership program that works with utilities, retailers, manufacturers, state and local government agencies, affiliates, and others to dispose of old refrigerated appliances using the best environmental practices available."
-      },
-      {
         "name": "Ecobee",
         "url": "https://www.ecobee.com/",
         "description": "Improve how people consume energy to create a more sustainable future. Live in harmony with a thermostat and sensor that learn and adapt to your schedule. _Lower the manufacturing footprint by buying one of their refurbished products._"
@@ -768,9 +773,19 @@ export const links = [
         "description": "However you heat your home, make sure you aren't leaking heat through insufficient insulation, and save money."
       },
       {
+        "name": "EPA's Responsible Appliance Disposal",
+        "url": "https://www.epa.gov/rad",
+        "description": "RAD is a voluntary partnership program that works with utilities, retailers, manufacturers, state and local government agencies, affiliates, and others to dispose of old refrigerated appliances using the best environmental practices available."
+      },
+      {
         "name": "Hamwells Showers",
         "url": "https://www.hamwells.com/",
         "description": "Shower systems that utilize heat exchangers to recapture heat and filtered pumps to recycle water up to 7 times before it is drained, thus significantly reducing water usage and energy consumption."
+      },
+      {
+        "name": "HomeCostCalcPro",
+        "url": "https://homecostcalcpro.com",
+        "description": "Free calculators to estimate insulation, HVAC and renovation material quantities accurately, helping avoid overbuying and material waste."
       },
       {
         "name": "Lancey",
@@ -788,14 +803,14 @@ export const links = [
         "description": "The emissions of a typical shower equal 3.5 – 7 km of driving. The mist shower, a satisfying but forgotten technology which uses very little water and energy, could be a solution. You can DIY convert almost any shower into a mist shower. The five-nozzle mist shower offers significant water and energy savings compared to a “normal” shower and does so without sacrificing comfort."
       },
       {
-        "name": "NY State Home Energy Assessment tool",
-        "url": "https://www.nyserda.ny.gov/All-Programs/Programs/Home-Energy-Efficiency-Upgrades",
-        "description": "Get a home energy audit and receive tools, resources, and aid to upgrade your home to be more energy efficient."
-      },
-      {
         "name": "Nebia Showers",
         "url": "https://nebia.com/",
         "description": "Nebia is proud to offer products that transform your mundane shower routine into a ritual, and also contribute to preserving the planet."
+      },
+      {
+        "name": "NY State Home Energy Assessment tool",
+        "url": "https://www.nyserda.ny.gov/All-Programs/Programs/Home-Energy-Efficiency-Upgrades",
+        "description": "Get a home energy audit and receive tools, resources, and aid to upgrade your home to be more energy efficient."
       },
       {
         "name": "PlanetCare Microfibre Laundry Filters",
@@ -831,11 +846,6 @@ export const links = [
         "name": "Solar Thermal Energy",
         "url": "https://en.wikipedia.org/wiki/Solar_thermal_energy",
         "description": "Solar thermal technology can be used for cooking, heating your home through radiant floors, radiators, or forced air. It can be used to heat water directly for hot showers too."
-      },
-      {
-        "name": "HomeCostCalcPro",
-        "url": "https://homecostcalcpro.com",
-        "description": "Free calculators to estimate insulation, HVAC and renovation material quantities accurately, helping avoid overbuying and material waste."
       }
     ]
   },
@@ -903,6 +913,11 @@ export const links = [
         "description": "Bridging startups and companies so they can co-create circular economy solutions"
       },
       {
+        "name": "ClimateTriage",
+        "url": "https://climatetriage.com/",
+        "description": "Discover a meaningful way to join open source projects by contributing to Good First Issues focused on climate and sustainability."
+      },
+      {
         "name": "Data Science for Social Good",
         "url": "https://dssg-berlin.org/",
         "description": "Berlin based group helping NGOs to make use of their data by connecting them with volunteer data scientists and analysts."
@@ -956,11 +971,6 @@ export const links = [
         "name": "Tech Jobs for Good",
         "url": "https://techjobsforgood.com/",
         "description": "Find tech jobs at social impact companies, foundations, and innovative nonprofits in the United States. They cover all sorts of impact areas, with Environment being one you can select. Some jobs are remote, some are in-office."
-      },
-      {
-        "name": "ClimateTriage",
-        "url": "https://climatetriage.com/",
-        "description": "Discover a meaningful way to join open source projects by contributing to Good First Issues focused on climate and sustainability."
       },
       {
         "name": "Terra.do",
@@ -1073,6 +1083,11 @@ export const links = [
         "description": "Independent global news produced daily, hosted by award-winning journalists Amy Goodman and Juan González. Our reporting includes breaking daily news headlines and in-depth interviews with people on the front lines of the world’s most pressing issues by a diversity of voices. Free from government funding, corporate sponsorship, underwriting or advertising revenue."
       },
       {
+        "name": "Green Pulse",
+        "url": "https://omny.fm/shows/green-pulse-1",
+        "description": "The Straits Times (A Singapore news outlet) analyses the beat of the changing environment, from biodiversity conservation to climate change."
+      },
+      {
         "name": "How to Save a Planet",
         "url": "https://gimletmedia.com/shows/howtosaveaplanet",
         "description": "weekly-ish podcast by Gimlet Media that asks the big questions: what do we need to do to solve the climate crisis, and how do we get it done? Journalist Alex Blumberg and scientist and policy nerd Dr. Ayana Elizabeth Johnson talk to people who are making a difference and work to figure out how to build the future we want, tackling a different subject related to the climate crisis each episode."
@@ -1081,11 +1096,6 @@ export const links = [
         "name": "People Fixing the World - BBC World Service",
         "url": "https://www.bbc.co.uk/programmes/p04grdbc",
         "description": "Brilliant solutions to the world’s problems. We meet people with ideas to make the world a better place and investigate whether they work."
-      },
-      {
-        "name": "TIL Climate Podcast",
-        "url": "https://climate.mit.edu/users/tilclimate-podcast",
-        "description": "This MIT podcast breaks down the science, technologies, and policies behind climate change, how it’s impacting us, and what we can do about it. Each quick episode gives you the what, why, and how on climate change -- from real scientists -- to help us make informed decisions for our future."
       },
       {
         "name": "Talking Headways: A Book Club for the Future of Transportation",
@@ -1103,9 +1113,9 @@ export const links = [
         "description": "Straight talk about the world’s transition from fossil fuels to renewables with energy expert Chris Nelder."
       },
       {
-        "name": "Green Pulse",
-        "url": "https://omny.fm/shows/green-pulse-1",
-        "description": "The Straits Times (A Singapore news outlet) analyses the beat of the changing environment, from biodiversity conservation to climate change."
+        "name": "TIL Climate Podcast",
+        "url": "https://climate.mit.edu/users/tilclimate-podcast",
+        "description": "This MIT podcast breaks down the science, technologies, and policies behind climate change, how it’s impacting us, and what we can do about it. Each quick episode gives you the what, why, and how on climate change -- from real scientists -- to help us make informed decisions for our future."
       }
     ]
   },
@@ -1168,14 +1178,14 @@ export const links = [
         "description": "Open-source drone reforestation technology. Drones, coupled with native coated seeds, can transform the efficiency with which we restore ecosystems."
       },
       {
-        "name": "EcoTree",
-        "url": "https://ecotree.green/",
-        "description": "Support the European forests and reap the benefits. Plant trees as an original and meaningful gift. Building complex, resistant, and multifunctional forests to promote resilience. For every tree harvested, three new ones are planted."
-      },
-      {
         "name": "Ecologi",
         "url": "https://ecologi.com/?r=5d01f2ed12ae7a358b75fdd7",
         "description": "Help the planet from your sofa, for less than a cheap bottle of wine per month. Watch your own forest come to life and offset your entire footprint for $6.50/€6 per-month. Then get your friends, family, business, and even your dog signed up!"
+      },
+      {
+        "name": "EcoTree",
+        "url": "https://ecotree.green/",
+        "description": "Support the European forests and reap the benefits. Plant trees as an original and meaningful gift. Building complex, resistant, and multifunctional forests to promote resilience. For every tree harvested, three new ones are planted."
       },
       {
         "name": "Eden Reforestation Projects",
@@ -1198,14 +1208,14 @@ export const links = [
         "description": "Using drones and automated planting, they plant at scale in urban environments using a fraction of the water. Their mission is to reforest the world’s 2 billion hectares of degraded land."
       },
       {
-        "name": "Protect Earth",
-        "url": "https://protect.earth",
-        "description": "Reforesting and rewilding the UK, working with landowners and buying land to create their own nature reservers. 180,000 trees planted in their first six years across 70 sites, with 240 acres under management, now restoring riparian buffer along the Bristol River Avon near Bath in a stretch already full of beavers."
-      },
-      {
         "name": "MyClimate",
         "url": "https://myclimate.org/",
         "description": "Helping reduce emissions through a whole bunch of different projects, from consulting companies on their footprint (and helping them to reduce), to education at schools, forest restoration, providing people in Rwanda with efficient cook stoves, and [a whole bunch more](https://www.myclimate.org/information/climate-protection-projects/). Fund them via donations, and use their flight/car/house/company footprint calculators."
+      },
+      {
+        "name": "Protect Earth",
+        "url": "https://protect.earth",
+        "description": "Reforesting and rewilding the UK, working with landowners and buying land to create their own nature reservers. 180,000 trees planted in their first six years across 70 sites, with 240 acres under management, now restoring riparian buffer along the Bristol River Avon near Bath in a stretch already full of beavers."
       },
       {
         "name": "Tree-Nation",
@@ -1286,6 +1296,26 @@ export const links = [
         "name": "UK Carbon Intensity",
         "url": "https://carbonintensity.org.uk/",
         "description": "This officially backed open API from Oxford University and the National Grid ESO gives a snapshot of how much carbon each unit of electricity consumed in the UK emits for every half hour. Also carries forecasts, regional breakdowns with some great charts and re-useable widgets. They also have [an app](https://www.cs.ox.ac.uk/people/alex.rogers/gridcarbon/)."
+      }
+    ]
+  },
+  {
+    "name": "Software",
+    "links": [
+      {
+        "name": "Open Sustainable Technology",
+        "url": "https://github.com/protontypes/open-sustainable-technology",
+        "description": "A directory of open-source projects covering climate change, sustainable energy, biodiversity, and natural resources."
+      },
+      {
+        "name": "Open-source code search for climate applications",
+        "url": "https://oss4climate.apps.pierrevf.com/ui/search",
+        "description": "Search open-source climate software and check each project's licence, programming language, and maintenance activity."
+      },
+      {
+        "name": "What is Green Software?",
+        "url": "https://philsturgeon.com/what-is-green-software/",
+        "description": "An introduction to reducing the environmental impacts of software and its supporting infrastructure."
       }
     ]
   },
@@ -1478,14 +1508,14 @@ export const links = [
         "description": "Oceanic Society was founded in 1969 by a group of San Francisco Bay Area sailors and scientists who were concerned about the state of the oceans and decided to take action. Inspired by the events of their day—like the Santa Barbara oil spill of 1969, the publication of Rachel Carson's Silent Spring, and growing public concern for the environment—they came together to form Oceanic Society, the first non-profit organization in America dedicated to marine conservation. Their aim was to bring greater public awareness and political action to issues of ocean health and to grow the global community of people working toward improved ocean stewardship. Oceanic Society helped put ocean conservation on the public radar. Some of our many accomplishments include: Creating the Oceanic Society Patrol and Farallon Patrol, pioneering ecotourism and volunteer vacations, inspiring a generation of ocean lovers through Oceans magazine, Leading the way in whale watching, strengthening local sea turtle conservation, globally and innovating a focus on behavior change."
       },
       {
-        "name": "TCV Green Gym",
-        "url": "https://www.tcv.org.uk/greengym/",
-        "description": "Volunteer outdoors with practical conservation activities that improve green spaces and help people stay active."
-      },
-      {
         "name": "Take Climate Action",
         "url": "https://takeclimateaction.uk/",
         "description": "Climate Action groups are made up of people like you and together they’ll bring about big systemic change. Join the network and kick-start climate action in your community."
+      },
+      {
+        "name": "TCV Green Gym",
+        "url": "https://www.tcv.org.uk/greengym/",
+        "description": "Volunteer outdoors with practical conservation activities that improve green spaces and help people stay active."
       },
       {
         "name": "Transition Network",
@@ -1578,11 +1608,6 @@ export const links = [
         "description": "Empowering people to clean the planet. Photograph a piece of litter, tag it, and discard properly. Participate in a challenge and hold wasteful brands accountable."
       },
       {
-        "name": "Too Good To Go",
-        "url": "https://toogoodtogo.com/",
-        "description": "toogoodtogo maps products that reach the best before date and shows where and how much you can save. Download the app, select a provider near you and start saving today."
-      },
-      {
         "name": "Olio",
         "url": "https://olioex.com/",
         "description": "We connect neighbors to share food, and other things, rather than chuck them away."
@@ -1639,6 +1664,11 @@ export const links = [
       },
       {
         "name": "Too Good To Go",
+        "url": "https://toogoodtogo.com/",
+        "description": "toogoodtogo maps products that reach the best before date and shows where and how much you can save. Download the app, select a provider near you and start saving today."
+      },
+      {
+        "name": "Too Good To Go",
         "url": "https://toogoodtogo.co.uk/",
         "description": "Sell your surplus food, easily and sustainably! Save delicious food and fight food waste. Find your favorite food and go rescue it."
       },
@@ -1668,6 +1698,11 @@ export const links = [
         "description": "Doctor in climate science from Oxford. Trying to make sense of climate change with fun YouTube vids."
       },
       {
+        "name": "DW Planet A",
+        "url": "https://www.youtube.com/c/DWPlanetA",
+        "description": "Planet A explores the shift towards an eco-friendly world — and challenges our ideas about what dealing with climate change means."
+      },
+      {
         "name": "Hot Mess",
         "url": "https://www.youtube.com/channel/UCsaEBhRsI6tmmz12fkSEYdw",
         "description": "A show about how climate change impacts all of us, and about how we can create a better future for our planet and ourselves. Hosted by Miriam Nielsen, Talia Buford, and Joe Hanson."
@@ -1681,11 +1716,6 @@ export const links = [
         "name": "Simon Clark",
         "url": "https://www.youtube.com/user/SimonOxfPhys",
         "description": "PhD in climate physics by day, YouTuber by night. He makes videos about both!"
-      },
-      {
-        "name": "DW Planet A",
-        "url": "https://www.youtube.com/c/DWPlanetA",
-        "description": "Planet A explores the shift towards an eco-friendly world — and challenges our ideas about what dealing with climate change means."
       }
     ]
   },
