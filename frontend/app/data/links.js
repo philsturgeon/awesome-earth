@@ -33,11 +33,6 @@ export const links = [
         "description": "An NGO partnering with philanthropists to tackle the climate crisis. They seek to ensure investments have the maximum impact."
       },
       {
-        "name": "Climworks",
-        "url": "http://climeworkspioneers.refr.cc/philsturgeon",
-        "description": "Climeworks Direct Air Capture technology captures CO₂ from air, mixes the CO₂ with water used by a geothermal energy plant, then pumps it deep underground. Through natural processes, the CO₂ reacts with the basaltic rock – and turns into stone within a few years, permanently and safely. Iceland is one of several locations around the world that provide ideal conditions for our pioneering process. Subscribe monthly to offset a little bit of your footprint, and support the growth of this early stage technology."
-      },
-      {
         "name": "Cool Earth",
         "url": "https://www.coolearth.org/",
         "description": "This charity was created to tackle climate change by reducing carbon emissions from rainforest loss."
@@ -68,39 +63,19 @@ export const links = [
         "description": "The Giki app provides accessible, independent, transparent information to help people change habits to live more sustainably. Our 14 badges cover sustainability, health and fairness."
       },
       {
-        "name": "Gold Standard",
-        "url": "https://www.goldstandard.org/take-action/offset-your-emissions",
-        "description": "Offset carbon emissions by purchasing verified carbon credits from a variety of certified, environmentally friendly projects."
-      },
-      {
-        "name": "Google Cloud Computing",
-        "url": "https://cloud.google.com/sustainability/",
-        "description": "Google are a long way from perfect, but Google Cloud advertises 100% renewable energy. They don't _just_ offset, they actually reduce the electricity usage too, and \"strive to build the world’s most energy-efficient computing network by squeezing more out of every watt of power we consume.\" Their main rival, Amazon AWS, does not do that, and actively hosts oil and gas companies, who use the platform to find more places to dig. Switching to Google Cloud (or a host who in turn is on Google Cloud), is one of many ways to make your platform have less impact on the earth."
-      },
-      {
-        "name": "Green-E Carbon Offsets",
-        "url": "https://www.green-e.org/certified-resources/carbon-offsets",
-        "description": "Green-e Climate is an excellent resource for carbon offsets. The organization holds retailers accountable by monitoring how offsets are transacted and advertised in the retail market, protecting both the buyer and the seller."
-      },
-      {
         "name": "No Meat Today",
         "url": "https://nomeat.today/",
         "description": "Your companion to eat less meat. It's good for you and the planet, but let's be honest, eating less meat is hard. Don't do it alone!"
       },
       {
         "name": "Patch",
-        "url": "https://www.usepatch.com",
+        "url": "https://www.patch.io/",
         "description": "Patch is the API for negative emissions. Developers can use Patch's API to make any transaction carbon neutral with a wide range of negative emission methods (e.g. direct air carbon capture, bio-oil geosequestration, enhanced weathering, reforestation and more)."
       },
       {
         "name": "Possible",
         "url": "https://www.wearepossible.org/",
         "description": "Combining individual and local actions with larger systemic change, we face our climate dread with a can-do attitude and sense of fun. Possible are tackling the climate crisis by inspiring people to act in 5 key areas - eat & buy, travel, energy, nature and talking."
-      },
-      {
-        "name": "Project Wren",
-        "url": "https://projectwren.com/",
-        "description": "Project Wren are a startup offering a web based, monthly subscription model for offsetting emissions. They also allow for offsetting of flights."
       },
       {
         "name": "Restons Les Pieds Sur Terre",
@@ -113,6 +88,11 @@ export const links = [
         "description": "Monitor the generation types that make up your electricity supply and see when the cleanest time to use electricity will be. See the carbon impact level of electricity generation, how your region compares to others in the UK and be notified when a record towards decarbonisation breaks."
       },
       {
+        "name": "Tradewater",
+        "url": "https://tradewater.co/",
+        "description": "Finds and destroys the most potent greenhouse gases before they are released into the atmosphere. These are old refrigerants that would leak into the atmosphere unless collected and destroyed."
+      },
+      {
         "name": "Trine - Solar Crowd-investing",
         "url": "https://www.trine.com/",
         "description": "Invest in solar projects bringing clean energy to emerging markets. Local solar partners will distribute and manage the solar products on the ground. If the loan is successful you will receive your investment and interest in return."
@@ -123,9 +103,9 @@ export const links = [
         "description": "A coalition aiming to catalyze business action and driving policy ambition to accelerate the zero-carbon transition."
       },
       {
-        "name": "Tradewater",
-        "url": "https://tradewater.us/",
-        "description": "Finds and destroys the most potent greenhouse gases before they are released into the atmosphere. These are old refrigerants that would leak into the atmosphere unless collected and destroyed. Work is funded by selling Carbon Offsets. You can subscribe to offset your carbon emissions."
+        "name": "Wren",
+        "url": "https://www.wren.co/",
+        "description": "Discover your carbon footprint and neutralize it by funding climate solutions from biochar to nature restoration."
       }
     ]
   },
@@ -478,11 +458,6 @@ export const links = [
         "description": "German bank which considers the future of our planet to be more important than access to VIP lounges at airports. Skip extra insurance products and fuel discounts, and get a premium account that focuses on climate protection."
       },
       {
-        "name": "TreeCard",
-        "url": "https://www.treecard.org/",
-        "description": "TreeCard - The wooden debit card that plants trees."
-      },
-      {
         "name": "Trine - Solar Crowd-investing",
         "url": "https://www.trine.com/",
         "description": "Invest in solar projects bringing clean energy to emerging markets. Local solar partners will distribute and manage the solar products on the ground. If the loan is successful you will receive your investment and interest in return."
@@ -508,11 +483,6 @@ export const links = [
         "description": "Get fruit, veg, pantry staples, and other organic food delivered in returnable, reusable, recyclable packaging. Seasonal boxes of veg so its not traveling around the world, sustainably sourced fish, they've even got beer."
       },
       {
-        "name": "Agricool - Local, healthy, sustainable food",
-        "url": "https://www.agricool.co/fr",
-        "description": "Des fruits et légumes, cultivés au coeur des villes, à moins de 15km de leur lieu de consommation. Frais, locaux, sans pesticides."
-      },
-      {
         "name": "NotCo",
         "url": "https://notco.com",
         "description": "The Not Company is a Foodtech, that reinvents animal-based foods using only plants. Unlike traditional food businesses, the company uses technology to recreate the same products we love to eat in a natural, sustainable and affordable way, keeping it functional, easy to use and mouthwateringly delicious. They use Artificial Intelligence to build a library of thousands of Plants and find how to use them, to recreate the same taste, smell, function, look and feel of the products we love. ALL PLANT-BASED."
@@ -520,7 +490,7 @@ export const links = [
       {
         "name": "All Plants - Vegan Prepared Meals",
         "url": "https://allplants.com/",
-        "description": "Get super tasty and 100% plant-based meals cooked by chefs and delivered straight to your door. Two people getting six meals works out at £5 a meal, which is amazing. Use [this referral link](https://allplants.mention-me.com/me/referee/registerko/48827185/206943008/er/796b4fb5d581862f565aa73f01fe733b8576831c/fe/cw?epr=1) to get £10 off your first box. We'll get £10 off our next box, so we'll spend that saving on trees on [Offset Earth](https://offset.earth/philsturgeon). 🥳"
+        "description": "Get super tasty and 100% plant-based meals cooked by chefs and delivered straight to your door. Two people getting six meals works out at £5 a meal, which is amazing."
       },
       {
         "name": "Bees Wrap",
@@ -1143,34 +1113,14 @@ export const links = [
     "name": "Politics",
     "links": [
       {
-        "name": "EU: Right to Repair",
-        "url": "https://repair.eu/",
-        "description": "Cracked screens, weak batteries, broken charging ports... We’d like to fix them, but instead we end up buying a new smartphone because repairs are too expensive, difficult or impossible. Reducing the lifespan of a product may drive sales, but this comes at the expense of consumers, workers and the planet. Ask the European Union to give people the Right to Repair by requiring manufacturers to design repairable smartphones and provide spare parts and repair information to all repairers and consumers."
-      },
-      {
         "name": "Energy Innovation and Carbon Dividend Act",
         "url": "https://energyinnovationact.org/",
         "description": "The Energy Innovation and Carbon Dividend Act (H.R. 763) will drive down America's carbon pollution and bring climate change under control, while unleashing American technology innovation and ingenuity. This policy was also introduced in the Senate in 2018 as S. 3791."
       },
       {
-        "name": "No Fracking in Alaska’s Arctic Wildlife Refuge",
-        "url": "https://act.nrdc.org/letter/welcome-arctic-190603",
-        "description": "Alaska’s Arctic National Wildlife Refuge is one of our last truly wild places — and it has been off-limits to oil companies for decades. But the Trump administration is closer than any administration in history to tearing open the Arctic Refuge for destructive oil and gas drilling."
-      },
-      {
         "name": "Our Children's Trust",
         "url": "https://www.ourchildrenstrust.org/",
         "description": "Leading the game-changing, youth-driven, global climate recovery campaign to secure the legal right to a stable climate and healthy atmosphere."
-      },
-      {
-        "name": "Save Wild Orcas and Wild Salmon",
-        "url": "https://www.change.org/p/wild-salmon-and-southern-resident-killer-whales-are-on-the-brink-of-extinction?signed=true",
-        "description": "Wild salmon and southern resident killer whales are on the brink of extinction. Now a misguided plan to feed the starving whales with hatchery salmon will push both endangered species closer to the edge, while costing taxpayers millions of dollars per year."
-      },
-      {
-        "name": "U.K. Double Tree Cover",
-        "url": "https://act.friendsoftheearth.uk/petition/tell-uk-government-double-tree-cover",
-        "description": "Over the centuries the United Kingdom has cleared its forests, leaving it with some of the lowest levels of woodland in Europe. If the government is serious about protecting the climate, it needs to bring back the lost trees."
       },
       {
         "name": "U.S. Gas-powered car free by 2040",
@@ -1189,13 +1139,8 @@ export const links = [
       },
       {
         "name": "US Damn Removal",
-        "url": "https://www.change.org/t/dam-removal-en-us",
-        "description": "[70 percent of the dams in the United States](https://www.ussdams.org/our-news/americas-aging-dams-in-need-of-repair/) are now more than 50 years old, with almost 2,000 of them rated as \"high-hazard\". About [1,000 dams have failed](https://apnews.com/75b1cd657f3e4fa3be6adaf968eb7df4) over the past four decades, killing 34 people, and now many are no longer adequate to handle the intense rainfall and floods of a changing climate."
-      },
-      {
-        "name": "Climate Reality",
-        "url": "https://climaterealityproject.org",
-        "description": "an initiative of former United States vice president and 2007 Nobel Peace Prize laureate Al Gore to make urgent action a necessity to address climate change issues through activism and cutting greenhouse gas emissions."
+        "url": "https://www.change.org/topic/dam-removal-en-us",
+        "description": "70% of the dams in the United States are now more than 50 years old, with almost 2,000 of them rated as \"high-hazard\". About [1,000 dams have failed](https://apnews.com/75b1cd657f3e4fa3be6adaf968eb7df4) over the past four decades, killing 34 people, and now many are no longer adequate to handle the intense rainfall and floods of a changing climate. With dams causing wild salmon populations to go extinct, their only benefit is hydropower, yet dams are woefully inefficient by modern standards. For example, the Tugalo Dam in Georgia destroyed 597 acres of temperate rainforest to produce 45 Megawatts, which is the equivalent of 7,500 homes adding 6kw rooftop solar panels. We should tear down these dams as soon as possible, be that when their contract runs out or sooner, instead of wasting tax-payer money operating them or trying to revive them. [More on Last Week Tonight](https://www.youtube.com/watch?v=Wpzvaqypav8)."
       }
     ]
   },
@@ -1211,11 +1156,6 @@ export const links = [
         "name": "Arbor Day Foundation",
         "url": "https://www.arborday.org/",
         "description": "The Arbor Day Foundation is a 501(c)(3) nonprofit conservation and education organization. A million members, donors, and partners support our programs to make our world greener and healthier."
-      },
-      {
-        "name": "Bunq Greencard",
-        "url": "https://www.bunq.com/easygreen",
-        "description": "Dutch online-only bank with a credit card which plants trees for the money you spend."
       },
       {
         "name": "Coforest",
@@ -1263,29 +1203,19 @@ export const links = [
         "description": "Using drones and automated planting, they plant at scale in urban environments using a fraction of the water. Their mission is to reforest the world’s 2 billion hectares of degraded land."
       },
       {
+        "name": "Protect Earth",
+        "url": "https://protect.earth",
+        "description": "Reforesting and rewilding the UK, working with landowners and buying land to create their own nature reservers. 180,000 trees planted in their first six years across 70 sites, with 240 acres under management, now restoring riparian buffer along the Bristol River Avon near Bath in a stretch already full of beavers."
+      },
+      {
         "name": "MyClimate",
         "url": "https://myclimate.org/",
         "description": "Helping reduce emissions through a whole bunch of different projects, from consulting companies on their footprint (and helping them to reduce), to education at schools, forest restoration, providing people in Rwanda with efficient cook stoves, and [a whole bunch more](https://www.myclimate.org/information/climate-protection-projects/). Fund them via donations, and use their flight/car/house/company footprint calculators."
       },
       {
-        "name": "Reforestum",
-        "url": "https://reforestum.com/",
-        "description": "Reforestum is an online marketplace to drive reforestation and forest conservation, incentivizing companies and individuals to easily offset their carbon footprint by acquiring and tracking forest shares and carbon credits. Reforestum offers transparency via remote sensing and AI, together with a comprehensible API for seamless integration."
-      },
-      {
-        "name": "Team Trees",
-        "url": "https://teamtrees.org/",
-        "description": "TeamTrees started in May 2019 when the internet challenged [Mr. Beast](https://twitter.com/MrBeastYT) to plant 20 million trees to commemorate hitting the 20M subscriber milestone. Fans then suggested he band together with a bunch of other YouTubers and influencers to make it happen."
-      },
-      {
         "name": "Tree-Nation",
         "url": "https://tree-nation.com/",
         "description": "With Tree-Nation you can plant trees everywhere, even in the most remote locations. You will know who is planting your trees, where they are located and how they are being planted."
-      },
-      {
-        "name": "TreeCard",
-        "url": "https://www.treecard.org/",
-        "description": "TreeCard - The wooden debit card that plants trees."
       },
       {
         "name": "Treedom",
@@ -1296,11 +1226,6 @@ export const links = [
         "name": "Trees for the Future",
         "url": "https://trees.org/",
         "description": "TREES plants all sorts of trees and plants, and nearly all of the trees used are either native or naturalized in the environments where they are planted. They partner with farmers to understand their needs and match them with species that will suit their needs and be environmentally benign."
-      },
-      {
-        "name": "Treeware",
-        "url": "https://treeware.earth",
-        "description": "Loads of open-source developers have a \"Buy me a coffee\" button on their software. Now you can have \"Buy me a tree!\" on your GitHub repository. Get the same \"Yay somebody cares about my work\" AND lessen the existential dread all in one. Powered by [Offset Earth](https://offset.earth/)."
       },
       {
         "name": "WeForest",
@@ -1398,6 +1323,11 @@ export const links = [
         "description": "GoGreen Solutions include both standardized products and customized solutions to help customers develop their own eco-friendly business models and green supply chains. With our carbon reports, climate neutral products, and green optimization, we give customers transparency, offset unavoidable emissions, and identify ways in which our customers can reduce emissions and waste. These optimization measures achieve savings potential that most companies would not be able to achieve on their own."
       },
       {
+        "name": "Octopus Electroverse",
+        "url": "https://electroverse.com/sign-up/magic?referralCode=ruby-duck-14002",
+        "description": "Find EV chargers all over Europe, and get one card to rule them all. In the UK this is 99% of public chargers, even if you've never heard of them, just swipe your membership card or click the button on the app and you're charging."
+      },
+      {
         "name": "Pod Point",
         "url": "https://pod-point.com",
         "description": "UK leaders in electric vehicle charging with innovative solutions for homes, workplaces and commercial organizations."
@@ -1411,11 +1341,6 @@ export const links = [
         "name": "Share Now",
         "url": "https://www.share-now.com/",
         "description": "With car-sharing, you don't have to buy or lease a car. Share Now cars are available around every street corner in loads of cities around the world. Find us in 16 major cities in 8 countries in Europe and all over the US – for all your plans, big and small. Includes free parking, no need to pay for maintenance, insurance, or petrol, and loads of them are electric too! Package deals available for businesses to help employees ditch their car when active/public transportation is not an option."
-      },
-      {
-        "name": "TomTom's EV Station Finder",
-        "url": "https://www.tomtom.com/products/ev-charging-availability-routing-services/",
-        "description": "With TomTom's EV charging infrastructure, 'eco-routing' to calculate energy efficient routes (!), in-range EV station finder, real-time availability monitoring, on-demand information, TomTom is continuing to invest in the largest electric vehicle map coverage with 330,000+ charging points in 50 countries throughout Europe, The Americas, the Middle East, and Asia."
       },
       {
         "name": "VanMoof",
@@ -1568,11 +1493,6 @@ export const links = [
         "description": "Oceanic Society was founded in 1969 by a group of San Francisco Bay Area sailors and scientists who were concerned about the state of the oceans and decided to take action. Inspired by the events of their day—like the Santa Barbara oil spill of 1969, the publication of Rachel Carson's Silent Spring, and growing public concern for the environment—they came together to form Oceanic Society, the first non-profit organization in America dedicated to marine conservation. Their aim was to bring greater public awareness and political action to issues of ocean health and to grow the global community of people working toward improved ocean stewardship. Oceanic Society helped put ocean conservation on the public radar. Some of our many accomplishments include: Creating the Oceanic Society Patrol and Farallon Patrol, pioneering ecotourism and volunteer vacations, inspiring a generation of ocean lovers through Oceans magazine, Leading the way in whale watching, strengthening local sea turtle conservation, globally and innovating a focus on behavior change."
       },
       {
-        "name": "Precious Plastic",
-        "url": "https://preciousplastic.com/",
-        "description": "Open-source community who share instructions for creating plastic shredders, injectors, and sheet presses, so you can create anything you want from used plastic. Collect plastic from neighbors, clean it, shred it, [3D print a mold](https://pinshape.com/blog/low-cost-injection-molding-using-3d-printing/), and create anything you can imagine! You can [buy the machines](https://preciousplastic.com/solutions/machines/overview.html) too if making them is out of your wheelhouse."
-      },
-      {
         "name": "Take Climate Action",
         "url": "https://takeclimateaction.uk/",
         "description": "Climate Action groups are made up of people like you and together they’ll bring about big systemic change. Join the network and kick-start climate action in your community."
@@ -1705,7 +1625,7 @@ export const links = [
       {
         "name": "Precious Plastic",
         "url": "https://preciousplastic.com/",
-        "description": "Open-source community who share instructions for creating plastic shredders, injectors, and sheet presses, so you can create anything you want from used plastic. Collect plastic from neighbors, clean it, shred it, [3D print a mold](https://pinshape.com/blog/low-cost-injection-molding-using-3d-printing/), and create anything you can imagine! You can [buy the machines](https://preciousplastic.com/solutions/machines/overview.html) too if making them is out of your wheelhouse."
+        "description": "Open-source community who share instructions for creating plastic shredders, injectors, and sheet presses, so you can create anything you want from used plastic. Collect plastic from neighbors, clean it, shred it, [3D print a mold](https://pinshape.com/blog/low-cost-injection-molding-using-3d-printing/), and create anything you can imagine! You can [buy the machines](https://www.preciousplastic.com/machines/overview) too if making them is out of your wheelhouse."
       },
       {
         "name": "Recycle Now",
