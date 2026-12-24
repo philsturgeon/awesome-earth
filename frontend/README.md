@@ -21,3 +21,5 @@ npm run build
 ```
 
 The README.md file in the root folder is automatically converted to /frontend/app/data/links.js at build time.
+
+Netlify builds from `frontend` and publishes the static export in `frontend/out` using the repository's `netlify.toml`.
