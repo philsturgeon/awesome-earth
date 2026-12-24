@@ -1,0 +1,6 @@
+folder: .
+httpsOnly: false
+pullRequestReview: true
+ignore:
+  files:
+    - ./frontend/README.md

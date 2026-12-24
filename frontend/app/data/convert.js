@@ -1,29 +1,21 @@
 // Convert the README.md file to JSON format
 const fs = require('fs')
+const path = require('path')
 
-// Read the input file
-fs.readFile('../README.md', 'utf8', (err, data) => {
-  if (err) {
-    console.error('Error reading file:', err)
-    return
-  }
+const readmePath = path.resolve(__dirname, '../../../README.md')
+const linksPath = path.join(__dirname, 'links.js')
+const data = fs.readFileSync(readmePath, 'utf8')
+const jsonOutput = processTextToJSON(data)
 
-  // Process the text data to JSON format
-  const jsonOutput = processTextToJSON(data)
+if (!jsonOutput.some((category) => category.links.length > 0)) {
+  throw new Error(`No links found in ${readmePath}`)
+}
 
-  // Write the JSON to links.js
-  fs.writeFile(
-    './app/data/links.js',
-    `export const links = ${JSON.stringify(jsonOutput, null, 2)};`,
-    (err) => {
-      if (err) {
-        console.error('Error writing file:', err)
-        return
-      }
-      console.log('File has been saved as links.js')
-    }
-  )
-})
+fs.writeFileSync(
+  linksPath,
+  `export const links = ${JSON.stringify(jsonOutput, null, 2)};`
+)
+console.log('File has been saved as links.js')
 
 function processTextToJSON(textData) {
   // Split sections and remove the first entries
