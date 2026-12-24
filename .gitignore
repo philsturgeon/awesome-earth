@@ -1,6 +1,6 @@
 node_modules/
-package-lock.json
-
-.vercel
+.astro/
+dist/
+dist/
 
 .DS_Store

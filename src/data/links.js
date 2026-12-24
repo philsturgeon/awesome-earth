@@ -633,6 +633,11 @@ export const links = [
     "name": "Footprint Calculators",
     "links": [
       {
+        "name": "Arbor",
+        "url": "https://www.arbor.eco/",
+        "description": "A carbon accounting platform that helps companies calculate and reduce emissions to reach net zero. It specializes in automated Product Carbon Footprinting (PCF) to measure impact across the full lifecycle."
+      },
+      {
         "name": "Carbon Analytics",
         "url": "https://www.co2analytics.com/",
         "description": "Link a Xero accounts to assess each purchase a company makes, calculating the carbon impact of things like fuel, power purchases, transportation and more as well as supply chain impacts."
@@ -843,9 +848,9 @@ export const links = [
         "description": "CuloClean is the portable bidet that you can plumb in your plastic bottle, fully discreet, efficient and portable. It is specially designed so that it fits in the two most common diameters of water bottle on the market."
       },
       {
-        "name": "Improve how you do laundry",
-        "url": "https://greenlivingideas.com/2014/09/23/3-easy-ways-to-green-your-laundry/",
-        "description": "Six tips for a more sustainable laundry routine."
+        "name": "Neat",
+        "url": "https://neatclean.com/",
+        "description": "Simple cleaning products with no plastic or toxic chemicals. Sleek refillable bottles you’ll actually want on your counter. Monthly refills in glass recyclable bottles which you can just add water to."
       },
       {
         "name": "Ocean Savers Cleaning Supplies",
@@ -858,19 +863,9 @@ export const links = [
         "description": "Zero plastic dishwasher and laundry tablet subscription. Contains child lock, they're FSC certified, half the price of traditional brands, and animal cruelty free."
       },
       {
-        "name": "Sonny",
-        "url": "https://www.indiegogo.com/projects/sonny-a-portable-bidet-for-eco-conscious-humans/x/17318484#/",
-        "description": "Never worry about running out of toilet paper again with Sonny, a sustainable alternative to wipes and paper for better hygiene and a greener planet."
-      },
-      {
         "name": "The Cheeky Panda",
         "url": "https://cheekypanda.com",
         "description": "100% bamboo tissues shipped with zero plastic, wipes in recyclable plastic, and carbon balanced through the World Land Trust."
-      },
-      {
-        "name": "The Crappy Planet - Bamboo Toilet Paper",
-        "url": "https://www.thecrappyplanet.com/",
-        "description": "According to the EPA, one hardwood tree produces approximately 45 kg of toilet paper and about 83 million toilet rolls are produced every day. Bamboo toilet paper production requires less energy, one-fifth of the water, produces considerably more fiber on less land area, generates 30-35% more oxygen than other plants and trees, and it reduces the amount of carbon dioxide by about the same amount. In addition, the production process requires that water and other materials are collected, reused and recycled. Finally, we invest 25% of our profits to stop deforestation and global warming."
       },
       {
         "name": "The Good Roll",
@@ -1123,11 +1118,6 @@ export const links = [
         "description": "Leading the game-changing, youth-driven, global climate recovery campaign to secure the legal right to a stable climate and healthy atmosphere."
       },
       {
-        "name": "U.S. Gas-powered car free by 2040",
-        "url": "https://www.curbed.com/2019/5/21/18632816/zero-emission-vehicles-act-ban-cars",
-        "description": "Federal legislation was proposed in both the House of Representatives and the Senate that could radically shift the way the U.S. tackles its climate crisis. The Zero-Emission Vehicles Act would eliminate the sale of gas-powered passenger cars in the U.S. by 2040."
-      },
-      {
         "name": "U.S. Save the \"Clean Power Plan\"",
         "url": "https://www.nrdc.org/save-clean-power-plan",
         "description": "Fossil-fueled power plants are responsible for nearly 40 percent of America’s carbon footprint. The Clean Power Plan calls for setting limits on this climate-warming pollution from these power plants, specifically at least 32 percent by 2030, compared to 2005 levels. By 2030, the Clean Power Plan could save the United States $20 billion in climate-related costs and deliver up to $34 billion in health benefits."
@@ -1299,7 +1289,7 @@ export const links = [
     "links": [
       {
         "name": "Biking vs. Driving Calculator",
-        "url": "https://bicycleuniverse.com/car-free-millionaire/",
+        "url": "https://www.omnicalculator.com/ecology/car-vs-bike",
         "description": "Riding your bike can make you a millionaire! You're paying more for your car than you think. A typical American who goes car-free for 35 years can save nearly a million dollars, even adjusted for inflation, and even if they pay for taxi, bus, and car-share trips often. Use the calculator to find how much you can save in your particular situation."
       },
       {
@@ -1376,16 +1366,6 @@ export const links = [
         "name": "Flight Free (UK)",
         "url": "https://flightfree.co.uk/",
         "description": "Aviation is the fastest growing contributor to greenhouse gas emissions at a time when we desperately need to reduce them. Pledge to go flight free in 2020."
-      },
-      {
-        "name": "Flight Free (USA)",
-        "url": "https://flightfreeusa.org/",
-        "description": "A grassroots campaign which asks people to agree not to fly in the year of 2020 – on condition that 100,000 others will also pledge to do the same."
-      },
-      {
-        "name": "Green Tickets",
-        "url": "https://greentickets.app/",
-        "description": "Traveling is amazing, right? We completely agree! But you probably know that traveling can have a large climate impact. With Green Tickets you can take responsibility of your travel behaviour and reduce your footprint, while still enjoying everything that traveling has to offer."
       },
       {
         "name": "Home Exchange",
@@ -1474,7 +1454,7 @@ export const links = [
       },
       {
         "name": "Greenpeace",
-        "url": "https://engage.us.greenpeace.org/onlineactions/Hx3BaZLxxkyUUo2Jfzsk7w2",
+        "url": "https://www.greenpeace.org/global/",
         "description": "Greenpeace has many ways for people to get involved. Start small by launching and participating in campaigns and petitions, or go further and discover or create events. Play an active role in achieving a green and peaceful future!"
       },
       {
@@ -1493,14 +1473,14 @@ export const links = [
         "description": "Oceanic Society was founded in 1969 by a group of San Francisco Bay Area sailors and scientists who were concerned about the state of the oceans and decided to take action. Inspired by the events of their day—like the Santa Barbara oil spill of 1969, the publication of Rachel Carson's Silent Spring, and growing public concern for the environment—they came together to form Oceanic Society, the first non-profit organization in America dedicated to marine conservation. Their aim was to bring greater public awareness and political action to issues of ocean health and to grow the global community of people working toward improved ocean stewardship. Oceanic Society helped put ocean conservation on the public radar. Some of our many accomplishments include: Creating the Oceanic Society Patrol and Farallon Patrol, pioneering ecotourism and volunteer vacations, inspiring a generation of ocean lovers through Oceans magazine, Leading the way in whale watching, strengthening local sea turtle conservation, globally and innovating a focus on behavior change."
       },
       {
+        "name": "TCV Green Gym",
+        "url": "https://www.tcv.org.uk/greengym/",
+        "description": "Volunteer outdoors with practical conservation activities that improve green spaces and help people stay active."
+      },
+      {
         "name": "Take Climate Action",
         "url": "https://takeclimateaction.uk/",
         "description": "Climate Action groups are made up of people like you and together they’ll bring about big systemic change. Join the network and kick-start climate action in your community."
-      },
-      {
-        "name": "Tell Microsoft to End Big Oil Contracts",
-        "url": "https://engage.us.greenpeace.org/onlineactions/Hx3BaZLxxkyUUo2Jfzsk7w2",
-        "description": "Right now, while our planet speeds toward the brink of the climate crisis, Microsoft is putting its foot on the accelerator. As oil and gas profits continue to fall, giant oil corporations have turned to cloud computing and artificial intelligence (AI) to answer their problems. Microsoft promises companies like ExxonMobil that its analytical tools and other AI technologies will help them discover and pump even more oil at a lower cost. This Greenpeace petition will let Microsoft know this is not acceptable."
       },
       {
         "name": "Transition Network",

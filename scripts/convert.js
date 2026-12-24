@@ -1,9 +1,8 @@
-// Convert the README.md file to JSON format
 const fs = require('fs')
 const path = require('path')
 
-const readmePath = path.resolve(__dirname, '../../../README.md')
-const linksPath = path.join(__dirname, 'links.js')
+const readmePath = path.resolve(__dirname, '../README.md')
+const linksPath = path.join(__dirname, '../src/data/links.js')
 const data = fs.readFileSync(readmePath, 'utf8')
 const jsonOutput = processTextToJSON(data)
 
@@ -11,17 +10,17 @@ if (!jsonOutput.some((category) => category.links.length > 0)) {
   throw new Error(`No links found in ${readmePath}`)
 }
 
+fs.mkdirSync(path.dirname(linksPath), { recursive: true })
 fs.writeFileSync(
   linksPath,
   `export const links = ${JSON.stringify(jsonOutput, null, 2)};`
 )
-console.log('File has been saved as links.js')
+console.log('File has been saved as src/data/links.js')
 
 function processTextToJSON(textData) {
-  // Split sections and remove the first entries
   const sections = textData.split('##').slice(2)
 
-  const result = sections
+  return sections
     .filter((section) => {
       const categoryName = section.trim().split('\n')[0]
       return categoryName !== 'Contributing' && categoryName !== 'License'
@@ -49,6 +48,4 @@ function processTextToJSON(textData) {
         links
       }
     })
-
-  return result
 }

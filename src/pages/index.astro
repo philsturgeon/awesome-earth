@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro'
+import { links } from '../data/links'
+import { marked } from 'marked'
+
+interface Link {
+  name: string
+  url: string
+  description: string
+}
+
+interface Category {
+  name: string
+  links: Link[]
+}
+
+const categories = links as Category[]
+---
+
+<Layout
+  title="Awesome Earth"
+  description="Discover amazing resources for a sustainable future"
+>
+  <header class="relative flex flex-wrap justify-center bg-[#1E824C] px-6 py-4 text-white sm:items-center sm:justify-between">
+    <div class="z-10 flex items-center gap-2">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+        <path d="M2 12h20"></path>
+      </svg>
+      <h1 class="text-2xl font-bold">Awesome Earth</h1>
+    </div>
+    <div class="relative z-10">
+      <input
+        id="search"
+        class="mt-5 w-[350px] rounded-md bg-white px-4 py-2 pr-10 text-gray-900 sm:mt-0"
+        placeholder="Search for climate solutions..."
+        type="search"
+        autocomplete="off"
+      />
+      <svg class="absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500 mt-[10px] sm:mt-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+    </div>
+    <div class="pointer-events-none absolute right-0 top-0 -z-10 h-[300px] w-[300px] rounded-full bg-gradient-to-r from-[#1E824C] to-[#3CB371] opacity-20"></div>
+    <div class="pointer-events-none absolute left-0 top-0 -z-10 h-[250px] w-[250px] rounded-full bg-gradient-to-r from-[#3CB371] to-[#00FA9A] opacity-20"></div>
+    <div class="pointer-events-none absolute right-[500px] top-0 -z-10 h-[200px] w-[200px] rounded-full bg-gradient-to-r from-[#00FA9A] to-[#1E824C] opacity-20"></div>
+  </header>
+
+  <main class="relative bg-transparent px-6 py-12">
+    <div class="flex justify-center">
+      <img src="/logo.png" width="500" height="500" alt="Awesome Earth" />
+    </div>
+    <h1 class="mb-10 text-center text-xl">
+      Awesome Earth is a set of resources, services, products and ideas you
+      can use to improve your climate footprint.
+    </h1>
+    <div id="categories" class="container mx-auto grid grid-cols-1 gap-8 pl-5 pr-5">
+      {categories.map((category) => (
+        <section class="relative mb-[50px] mt-5 rounded-md shadow-lg" data-category={category.name}>
+          <div class="pointer-events-none absolute -left-10 -top-[60px] -z-10 h-[200px] w-[200px] rounded-full bg-gradient-to-r from-[#1E824C] to-[#3CB371] opacity-20"></div>
+          <div class="bg-white bg-opacity-50 p-6">
+            <h2 class="text-2xl font-bold">{category.name}</h2>
+          </div>
+          <div class="grid grid-cols-1 gap-4 bg-white bg-opacity-50 p-6">
+            {category.links.map((link) => (
+              <div class="linkDescription" data-link data-search={`${link.name} ${link.description}`}>
+                <a class="font-bold text-[#1E824C]" href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a>{' - '}<span class="flex-1" set:html={`<span>${marked.parseInline(link.description)}</span>`}></span>
+              </div>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </main>
+
+  <footer class="relative bg-[#1E824C] px-6 py-6 text-white">
+    <div class="container mx-auto flex items-center justify-center">
+      <div class="z-10 flex items-center gap-2">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+          <path d="M2 12h20"></path>
+        </svg>
+        <span>Awesome Earth</span>
+      </div>
+    </div>
+    <div class="pointer-events-none absolute bottom-0 right-0 -z-10 h-[200px] w-[200px] rounded-full bg-gradient-to-r from-[#1E824C] to-[#3CB371] opacity-20"></div>
+    <div class="pointer-events-none absolute bottom-0 left-0 -z-10 h-[150px] w-[150px] rounded-full bg-gradient-to-r from-[#3CB371] to-[#00FA9A] opacity-20"></div>
+  </footer>
+</Layout>
+
+<script>
+  const input = document.querySelector<HTMLInputElement>('#search')
+  const categories = document.querySelectorAll<HTMLElement>('[data-category]')
+
+  input?.addEventListener('input', () => {
+    const query = input.value.trim().toLowerCase()
+
+    categories.forEach((category) => {
+      let visibleLinks = 0
+      category.querySelectorAll<HTMLElement>('[data-link]').forEach((link) => {
+        const matches = !query || (link.dataset.search?.toLowerCase().includes(query) ?? false)
+        link.hidden = !matches
+        if (matches) visibleLinks++
+      })
+      category.hidden = visibleLinks === 0
+    })
+  })
+</script>
