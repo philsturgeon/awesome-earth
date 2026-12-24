@@ -4,15 +4,16 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node ./app/data/convert.js",
     "dev": "next dev",
     "build": "node ./app/data/convert.js && next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "14.2.25",
-    "react": "^18",
-    "react-dom": "^18",
+    "next": "^16.1.5",
+    "react": "^19",
+    "react-dom": "^19",
     "react-markdown": "^9.0.1"
   },
   "devDependencies": {
