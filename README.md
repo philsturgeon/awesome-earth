@@ -198,6 +198,7 @@ The world is simultaneously underwater and on fire, and people want to know what
 
 ## Home Improvements
 
+- [Air Purifier Electricity Cost Calculator](https://www.aqitocigarettescalculator.org/tools/air-purifier-electricity-cost-calculator) - Compare two fan settings at the same daily runtime and see filter costs separately.
 - [All Green](https://www.all-green.co.uk/) - A selection of environmentally friendly products for the home, garden, pets and other stuff.
 - [Barry](https://barry.energy) - Få et smart strømforbrug. Udskift din gamle el-leverandør med en app til din strøm.
 - [Domestic Renewable Heat Incentive (RHI)](https://www.gov.uk/domestic-renewable-heat-incentive) - You could get money towards renewable heating costs in your home. You can claim for biomass boilers, solar water heating, heat pumps. Payments are made for 7 years and are based on the amount of renewable heat made by your heating system.
