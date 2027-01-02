@@ -340,21 +340,6 @@ export const links = [
     ]
   },
   {
-    "name": "Development",
-    "links": [
-      {
-        "name": "1 Click Impact",
-        "url": "https://docs.1clickimpact.com/",
-        "description": "Comprehensive sustainability API platform for developers featuring Tree Planting API, Carbon Capture API, Ocean Cleanup API, and more. Plant trees with every purchase, offset carbon emissions automatically, clean oceans, and integrate sustainability features seamlessly into your existing products. Easy integration for e-commerce platforms, mobile apps, and web applications to make any business climate-positive with minimal code."
-      },
-      {
-        "name": "Step CI",
-        "url": "https://docs.stepci.com/guides/co2-testing.html",
-        "description": "Open-source framework for API Quality Assurance, which tests REST, GraphQL and gRPC automated and from Open API spec. It lets you calculate carbon emissions of your API calls."
-      }
-    ]
-  },
-  {
     "name": "Documentaries",
     "links": [
       {
@@ -1303,6 +1288,21 @@ export const links = [
     "name": "Software",
     "links": [
       {
+        "name": "What is Green Software?",
+        "url": "https://philsturgeon.com/what-is-green-software/",
+        "description": "An introduction to reducing the environmental impacts of software and its supporting infrastructure."
+      },
+      {
+        "name": "1 Click Impact",
+        "url": "https://docs.1clickimpact.com/",
+        "description": "Comprehensive sustainability API platform for developers featuring Tree Planting API, Carbon Capture API, Ocean Cleanup API, and more. Plant trees with every purchase, offset carbon emissions automatically, clean oceans, and integrate sustainability features seamlessly into your existing products. Easy integration for e-commerce platforms, mobile apps, and web applications to make any business climate-positive with minimal code."
+      },
+      {
+        "name": "Step CI",
+        "url": "https://docs.stepci.com/guides/co2-testing.html",
+        "description": "Open-source framework for API Quality Assurance, which tests REST, GraphQL and gRPC automated and from Open API spec. It lets you calculate carbon emissions of your API calls."
+      },
+      {
         "name": "Open Sustainable Technology",
         "url": "https://github.com/protontypes/open-sustainable-technology",
         "description": "A directory of open-source projects covering climate change, sustainable energy, biodiversity, and natural resources."
@@ -1311,11 +1311,6 @@ export const links = [
         "name": "Open-source code search for climate applications",
         "url": "https://oss4climate.apps.pierrevf.com/ui/search",
         "description": "Search open-source climate software and check each project's licence, programming language, and maintenance activity."
-      },
-      {
-        "name": "What is Green Software?",
-        "url": "https://philsturgeon.com/what-is-green-software/",
-        "description": "An introduction to reducing the environmental impacts of software and its supporting infrastructure."
       }
     ]
   },

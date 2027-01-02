@@ -8,7 +8,8 @@
     "dev": "astro dev",
     "build": "node ./scripts/convert.js && astro build",
     "start": "astro dev",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "test": "node --test"
   },
   "dependencies": {
     "@astrojs/tailwind": "^6.0.2",
