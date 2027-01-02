@@ -441,5 +441,4 @@ Please send us a PR because all this data is powered by contributions. We're try
 
 ## License
 
-The list in this README under [CCO](https://creativecommons.org/publicdomain/zero/1.0/)
-but the remaining source code is [MIT](https://choosealicense.com/licenses/mit/).
+The list in this README is dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/), but the remaining source code is licensed under [MIT](https://choosealicense.com/licenses/mit/).
